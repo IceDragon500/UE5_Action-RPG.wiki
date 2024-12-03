@@ -10,7 +10,7 @@
 
 Aura.bulid.cs中添加了"EnhancedInput"
 
-UPROPERTY(EditAnywhere, Category= "角色属性|增强输入")
+`UPROPERTY(EditAnywhere, Category= "角色属性|增强输入")
 class UInputMappingContext* InputContext;
 
 void AAuraCharacterBase::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
@@ -22,4 +22,4 @@ void AAuraCharacterBase::SetupPlayerInputComponent(UInputComponent* PlayerInputC
 		
 	}
 
-}
+}`
